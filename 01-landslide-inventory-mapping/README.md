@@ -3,7 +3,7 @@
 Geohazard assessment project involving the preparation of an official landslide inventory card (*Karta Rejestracyjna Osuwiska*) and cartographic visualizations in the **ETRF2000-PL / CS92 (EPSG:2180)** coordinate reference system.
 
 ## Project Overview
-- **Study Area:** [Pietrzejowice, Poland]
+- **Study Area:** Pietrzejowice, Poland
 - **Course:** Geohazards (*Geozagrożenia* – AGH University of Krakow)
 - **Coordinate System:** PUWG 1992 (EPSG:2180)
 - **Methodology:** Polish Geological Institute (PIG-PIB) – SOPO standard
