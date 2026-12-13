@@ -3,7 +3,7 @@
 Spatial and statistical analysis of urban sealing and land cover changes over a 40,000 m² test area using historical and current orthophotomaps in **PUWG 1992 (EPSG:2180)**.
 
 ## Project Overview
-- **Course:** Spatial Information Technology / Photogrammetry & Remote Sensing (*PTiF* – AGH University of Krakow)
+- **Course:** Fundamentals of Remote Sensing and Photogrammetry (*Podstawy teledetekcji i fotogrametrii* – AGH University of Krakow)
 - **Study Area:** 40,000 m² (4 ha) urban test site
 - **Coordinate System:** ETRF2000-PL / CS92 (EPSG:2180)
 - **Tools Used:** QGIS (Vector Digitization, Field Calculator, Basic Statistics for Fields)
