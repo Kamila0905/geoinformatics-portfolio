@@ -6,7 +6,7 @@ Geohazard assessment project involving field mapping and the preparation of an o
 - **Study Area:** Pietrzejowice (Kocmyrzów-Luborzyca Commune, Lesser Poland Voivodeship, Poland)
 - **Course:** Geohazards (*Geozagrożenia* – AGH University of Krakow)
 - **Coordinate System:** PUWG 1992 (EPSG:2180)
-- **Tools & Methodology:** QGIS, Avenza Maps (field GPS data collection), Polish Geological Institute (PIG-PIB) – SOPO standard
+- **Tools & Methodology:** ArcGIS, Avenza Maps (field GPS data collection), Polish Geological Institute (PIG-PIB) – SOPO standard
 
 ## Workflow & Data Sources
 - **Field Survey:** In-situ geomorphological mapping and GPS point collection (main scarp, landslide boundaries, terrain features) using **Avenza Maps**.
